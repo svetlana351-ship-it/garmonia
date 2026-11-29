@@ -1,0 +1,6 @@
+/* Правки после сборки: спокойнее фон первого экрана и якорь не уходит под шапку. */
+.s-hero__bg img { opacity: .18; }
+.s-hero__bg::after {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 58%, transparent), var(--c-canvas) 96%);
+}
+#widget { scroll-margin-top: 86px; }
